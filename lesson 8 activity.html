@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>background effects</title>
+    <style>
+        h1 {
+            color: red;
+            text-align: center;
+        }
+
+        #header {
+            color: blue;
+            text-align: left;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: yellow;
+            width: 200px;
+            height: 200px;
+        }
+
+        #container {
+            background-color: green;
+            width: 200px;
+            height: 200px;
+            text-align: right;
+            color: blue;
+        }
+
+        body {
+
+            background-image: url("https://images.pexels.com/photos/56866/garden-rose-red-pink-56866.jpeg?cs=srgb&dl=pexels-pixabay-56866.jpg&fm=jpg");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: scroll;
+        }
+
+        .main {
+            background: linear-gradient(to left, red 5%, orange 10%, green 5%, rgb(235, 2, 118) 50%, rgb(4, 176, 224)30%);
+            width: 200px;
+            height: 200px;
+        }
+
+        .grad {
+            background: radial-gradient(red 5%, orange 10%, green 5%, dark rgb(235, 2, 118) 50%, rgb(4, 176, 224)30%);
+            width: 200px;
+            height: 200px;
+
+        }
+    </style>
+
+    <head>
+
+    <body>
+        <h1>background effects</h1>
+        <div id="header">
+            this is div tag with id selector
+        </div>
+        <div id="container"> this is div tag with id selector container div</div>
+        <div class="main"> linear gradient</div>
+        <div class="grad"> this is radial gradient</div>
+    </body>
+
+</html>
